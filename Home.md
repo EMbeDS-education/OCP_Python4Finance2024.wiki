@@ -3,6 +3,8 @@ This is the home page of the github wiki
 - __ONLINE CERTIFICATION PROGRAM PYTHON PER LA FINANZA 2024 @ POLIMI Graduate School of Management__ 
 - held by Andrea Vandin
 
+---
+
 ### Class 1: 
 * Jupyter notebooks: 
     * [Introduction to Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/01introduzioneAPython.ipynb) 
