@@ -5,7 +5,30 @@ This is the home page of the github wiki
 
 ### Class 1: 
 * Jupyter notebooks: 
-    * [Introduction to Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/01introduzioneAPython.ipynb) 
+    * [Introduzione a Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/01introduzioneAPython.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/01introduzioneAPython.ipynb)
 * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01introduzioneAPython_Assignments.ipynb)
 
+### Class 2: 
+* Jupyter notebooks: 
+    * [Verso codice piu' complesso: Strutture Dati e Algoritmi](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/02struttureDatiEAlgoritmi.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/02struttureDatiEAlgoritmi.ipynb)
+* Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/02struttureDatiEAlgoritmi_Assignments.ipynb)
+
+### Class 3: 
+* Jupyter notebooks: 
+    * [Verso codice di qualita' maggiore: Modularizzazione e programmazione ad oggetti](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/03oop.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/03oop.ipynb)
+* Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/03oop_Assignments.ipynb)
+
+### Class 4: 
+* Jupyter notebooks: 
+    * [Verso codice piu' efficiente per computazioni numeriche: Numpy](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/04_05numpy_pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/04_05numpy_pandas.ipynb)
+* Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/04_05numpy_pandas.ipynb)
+
+### Class 6: 
+* Jupyter notebooks: 
+    * [Verso codice piu' efficiente per data tabellari: Pandas](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/04_05numpy_pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/04_05numpy_pandas.ipynb)
+* Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/04_05numpy_pandas.ipynb)
