@@ -13,7 +13,7 @@ These classes can be divided in two macro topics:
   - Pandas and its _dataframes_: the python library for tabular data
 ---
 
-# Get the _slides_ (JupyterLab notebooks) used in class. 
+## Get the _slides_ (JupyterLab notebooks) used in class
 - And test your learning process with the online auto-testing coding assignments!
 
 
