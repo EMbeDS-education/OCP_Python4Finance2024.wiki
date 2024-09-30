@@ -16,7 +16,7 @@ These classes can be divided in two macro topics:
 ### Classes 1, 2, 3: 
 * [Jupyter notebook](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
 * Assignments 
-    - Console I/O LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Assignments.ipynb)
+    - Console I/O LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Live.ipynb)
     - Data types and operations LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/classes_1_2_3_Assignments.ipynb)
     - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/classes_1_2_3_Assignments.ipynb)
 
