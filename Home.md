@@ -8,10 +8,9 @@ These classes can be divided in two macro topics:
   - Introduction to python
   - Towards more complex code: Data structures and algorithms
   - Towards higher quality code: Modularization and object-oriented programming
-- Classes 4, 6: advanced python libraries for data processing
+- Classes 4, 6: Advanced Libraries for data manipulation/visualization
   - Numpy and its _arrays_: the python library for numerical computation
   - Pandas and its _dataframes': the python library for tabular data
-
 ---
 
 ### Classes 1, 2, 3: 
@@ -29,8 +28,6 @@ These classes can be divided in two macro topics:
 
 ### Classes 4, 6: 
 * [Jupyter notebook](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
-    * [Introduction to Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
 * Assignments 
   - Class 4
     - Console I/O [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Assignments.ipynb)
