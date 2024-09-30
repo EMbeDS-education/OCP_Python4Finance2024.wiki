@@ -1,5 +1,3 @@
-<img src="https://github.com/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/images/POLIMI.png" width="700">
-
 This is the home page of the github wiki 
 - collecting all material of __classes 1,2,3,4,6__ of the 
 - __ONLINE CERTIFICATION PROGRAM PYTHON PER LA FINANZA 2024 @ POLIMI Graduate School of Management__ 
@@ -32,3 +30,4 @@ These classes can be divided in two macro topics:
     - Assignments numpy [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/classes4_6_Assignments.ipynb)
 
 ---
+<img src="https://github.com/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/images/POLIMI.png" width="700">
