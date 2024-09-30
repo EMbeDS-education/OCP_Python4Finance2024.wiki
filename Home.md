@@ -5,14 +5,15 @@ This is the home page of the github wiki
 
 ---
 
-### Class 1: 
+### Class 1, 2, 3: 
 * Jupyter notebooks: 
     * [Introduction to Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
 * Assignments 
-  - Console I/O [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Assignments.ipynb)
-  - Data types and operations LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.02_DataTypesAndOperations_Live.ipynb)
-  - Data types and operations [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.03_DataTypesAndOperations_Assignments.ipynb)
+  - Class 1
+    - Console I/O [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Assignments.ipynb)
+    - Data types and operations LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.02_DataTypesAndOperations_Live.ipynb)
+    - Data types and operations [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.03_DataTypesAndOperations_Assignments.ipynb)
 
 
 ### Class 2: 
