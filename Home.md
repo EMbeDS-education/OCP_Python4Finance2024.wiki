@@ -1,3 +1,5 @@
+<img src="https://github.com/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/images/POLIMI.png" width="200">
+
 This is the home page of the github wiki 
 - collecting all material of __classes 1,2,3,4,6__ of the 
 - __ONLINE CERTIFICATION PROGRAM PYTHON PER LA FINANZA 2024 @ POLIMI Graduate School of Management__ 
