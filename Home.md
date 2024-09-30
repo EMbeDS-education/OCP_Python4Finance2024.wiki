@@ -14,6 +14,10 @@ This is the home page of the github wiki
     - Console I/O [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.01_ConsoleIOandVariables_Assignments.ipynb)
     - Data types and operations LIVE [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.02_DataTypesAndOperations_Live.ipynb)
     - Data types and operations [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/01.03_DataTypesAndOperations_Assignments.ipynb)
+  - Class 2
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/02struttureDatiEAlgoritmi_Assignments.ipynb)
+  - Class 3
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/assignments/03oop_Assignments.ipynb)
 
 
 ### Class 2: 
