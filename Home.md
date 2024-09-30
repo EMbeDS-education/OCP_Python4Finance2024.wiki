@@ -6,7 +6,7 @@ This is the home page of the github wiki
 ---
 
 ### Class 1, 2, 3: 
-* Jupyter notebooks: 
+* [Jupyter notebook]](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) 
     * [Introduction to Python](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
 * Assignments 
