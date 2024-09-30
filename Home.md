@@ -13,6 +13,10 @@ These classes can be divided in two macro topics:
   - Pandas and its _dataframes_: the python library for tabular data
 ---
 
+# Get the _slides_ (JupyterLab notebooks) used in class. 
+- And test your learning process with the online auto-testing coding assignments!
+
+
 ### Classes 1, 2, 3: 
 * [Jupyter notebook](https://github.com/EMbeDS-education/OCP_Python4Finance2024/raw/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/classes_1_2_3.ipynb)
 * Assignments 
